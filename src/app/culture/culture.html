@@ -1,0 +1,29 @@
+<div>
+    <form >
+
+        <label for="firstName">First Name</label><br />
+        <!-- <input type="text" [ngClass]="{ 'is-active':isActive , 'is-inactive': !isActive}" id="firstName"
+        placeholder="Enter your name" /> -->
+
+        <input type="text"  (change)="onChange($event)"
+            [ngStyle]="getNgStyles()" id="firstName" placeholder="Enter your name" />
+        <br />
+        <button (click)="clickedSubmitted($event)">Submit</button>
+    </form>
+
+    <p [style.border]="'10px solid gray'" >culture works!</p>
+    <p>Sample Works</p>
+    <p>Hi My name is {{name}} and age is {{age}} and I am
+        {{ getIsActive()}}
+    </p>
+
+    <!--
+      onclick = (click)
+      onfocus = (focus)
+      onchange =(change)
+
+    -->
+    <app-culture-details (sendBackResponseEvent)="catchResponse($event)"
+        [cultureName]="culture.name"></app-culture-details>
+
+</div>

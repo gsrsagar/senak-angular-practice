@@ -1,0 +1,41 @@
+<div claas="tempDiv">
+    <p>tempforms works!</p>
+    <form #userFormNG="ngForm" (ngSubmit)="SubmitForm(userFormNG)">
+        <label class="form-label" for="userNameField">UserName</label><br />
+        <input #username="ngModel" [(ngModel)]="userForm.username" minlength="8" maxlength="10" class="form-control"
+            required type="text" name="username" id="userNameField" /><br />
+        <span style="color:rgb(148, 32, 32);" *ngIf="username?.invalid && username?.touched">
+            Invalid Length plese etner corredct value
+
+        </span><br />
+        <label class="form-label" for="ageField">Age</label><br />
+        <input #age="ngModel" [(ngModel)]="userForm.age" min="18" max="99" class="form-control" required type="number"
+            name="age" id="ageField" /><br />
+        <span style="color:rgb(148, 32, 32);" *ngIf="age?.invalid && age?.touched">
+            Please enter correct value
+
+        </span><br />
+        <label class="form-label" for="emailIdField">email id</label><br />
+        <input [(ngModel)]="userForm.emailid" minlength="8" maxlength="100" class="form-control" type="email" required
+            type="text" name="emailid" id="emailIdField" /><br />
+              <label class="form-label" for="firstname">first name</label><br />
+            
+
+        <label class="form-label" for="roleField">Role</label><br />
+        <input [(ngModel)]="userForm.role" minlength="2" maxlength="10" class="form-control" required type="text"
+            name="role" id="roleField" /><br />
+        <br />
+        <button class="btn btn-primary" type="submit">{{isEditMode ? 'Update User ' : 'Register'}}</button>
+
+    </form>
+
+    <h2>Loaded users</h2>
+    <div *ngFor="let user of users$ | async ">
+        <p>{{user?.username ?? user?.fullName ?? ''}}</p>
+        <p>{{user?.emailid ?? user?.email ?? ''}}</p>
+        <p>{{user.age}}</p>
+        <p>{{user.role}}</p>
+        <button (click)="bindUdateUser(user)">Update User</button>
+        <button (click)="deleteUser(user.id)">Delete</button>
+    </div>
+</div>

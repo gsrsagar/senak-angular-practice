@@ -1,0 +1,12 @@
+<p>All user to be loaded</p>
+<div *ngFor="let user of users$ | async">
+    <div style="border: 1px solid gray;">
+        <p>Id : {{user.id}}</p>
+        <p>UserId : {{user.userId}}</p>
+        <p>Is Completed : {{user.completed}}</p>
+        <p>Title : {{user.title}}</p>
+    </div>
+</div>
+<div *ngIf="error$ | async">
+    {{error$.message}}
+</div>

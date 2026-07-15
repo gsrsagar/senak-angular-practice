@@ -1,0 +1,8 @@
+<div>
+    <p>Hi this is Sagar Reddy</p>
+</div>
+<div *ngFor="let user of users | async">
+    <p>{{user.name.firstname}}</p>
+    <p>{{user.id}}</p>
+    <p>{{user.phone}}</p>
+</div>

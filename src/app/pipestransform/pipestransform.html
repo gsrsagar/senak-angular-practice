@@ -1,0 +1,10 @@
+<p>pipestransform works!</p>
+<p>Date : {{ date | date:'full'}}</p>
+<div>{{ 2 | exponential:10}}</div>
+<p>AMount in Dollars : {{ amount | currency:'CAD'}}</p>
+<p>Name :{{ name | uppercase}}</p>
+<div *ngFor="let user of data$ | async">
+    <p><b>{{user | json}}</b></p>
+</div>
+
+

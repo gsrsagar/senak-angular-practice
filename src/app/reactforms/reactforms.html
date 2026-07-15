@@ -1,0 +1,39 @@
+<p>reactforms works!</p>
+<form [formGroup]="userForm" (ngSubmit)="onSubmit(userForm)">
+    <label for="userId">User Name</label><br />
+    <input type="text" formControlName="username" id="userId" /><br />
+    <span style="font:600;color:rgb(124, 13, 13)" *ngIf="userForm.get('username')?.invalid && userForm.get('username')?.touched">
+        if touched it please eenter valid value
+    </span>
+    <label for="ageId">Age</label><br />
+    <input type="number" formControlName="age" id="ageId" /><br />
+
+
+    <label for="emailIDS">Email id </label><br />
+    <input type="email" formControlName="emailid" id="emailIDS" /><br />
+
+
+    <label>SKills</label>
+    <div formArrayName="skills">
+        <div *ngFor="let skilll of skillsList; let i = index" [formGroupName]="i" class="dynamic-item">
+            <label>Skill Name</label>
+            <input formControlName="skill" placeholder="e.g. Angular">
+            <label>Version :{{skilll.get("version").value}}</label>
+            <button (click)="removeSkill(i)">Remove Skill</button>
+        </div>
+        <button (click)="addNewSkill()">Add Skills</button>
+    </div>
+    <label>Address</label>
+    <div formArrayName="addresses">
+        <div *ngFor="let address of addressList; let i = index" [formGroupName]="i" class="dynamic-item">
+            <label>Address Street No</label>
+            <input formControlName="streetno" placeholder="street">
+             <label>Full Addrwss</label>
+            <input formControlName="streetno" placeholder="fulladdress">
+           
+        </div>
+        <button (click)="addNewAddress()">Add Addres</button>
+    </div>
+    <button>Submit</button>
+
+</form>

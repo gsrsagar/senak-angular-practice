@@ -1,0 +1,16 @@
+<p>courses works!</p>
+<!-- <app-culture></app-culture> -->
+<ng-content>    </ng-content>
+<!-- <div [ngSwitch]="userType">
+  <p *ngSwitchCase="'Student'" Highligher>Sample User</p>
+  <p *ngSwitchCase="'HR'" Highligher>HR Manager</p>
+  <p *ngSwitchCase="'Manager'" Highligher>Manager</p>
+  <p *ngSwitchCase="'Admin'" Highligher>Administrator</p>
+  <p *ngSwitchDefault>Unknown User Type</p>
+</div> -->
+<div *ngFor="let course of courses">
+  <p>{{course.courseName}}</p>
+  <p>{{course.courseDescription}}</p>
+  <p>{{course.courseDuration}}</p>
+  <button (click)="openCourse(course.id)" >Open Course</button>
+</div>
