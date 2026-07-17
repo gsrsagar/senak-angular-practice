@@ -14,7 +14,7 @@ import { loadUsers } from './stores/actions';
 export class NgrxStoreExample implements OnInit {
 
   protected users$!:Observable<any>;
-  protected error$!:Observable<string |null>;
+  protected error$!:Observable<any>;
   protected loading$!:Observable<boolean>;
 
   constructor(private store:Store){

@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Rxjschild } from './rxjschild';
+import { RxjsOperators } from './rxjs-operators';
 
-describe('Rxjschild', () => {
-  let component: Rxjschild;
-  let fixture: ComponentFixture<Rxjschild>;
+describe('RxjsOperators', () => {
+  let component: RxjsOperators;
+  let fixture: ComponentFixture<RxjsOperators>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [Rxjschild],
+      declarations: [RxjsOperators],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Rxjschild);
+    fixture = TestBed.createComponent(RxjsOperators);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

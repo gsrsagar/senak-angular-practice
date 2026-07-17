@@ -22,9 +22,13 @@ export class Homeservice { // 1 object
         return this.users;
     }
 
-    public getUsersFROMAPI(): Observable<any[]> {
+    public getUsersFROMAPI(): Observable<any> {
         return this.httpCLient.get("https://fakestoreapi.com/users") as Observable<any[]>;
         //https://fakestoreapi.com/users
+    }
+
+    public getMoviesData():Observable<any>{
+        return this.httpCLient.get("https://jsonfakery.com/movies/paginated");
     }
 
 

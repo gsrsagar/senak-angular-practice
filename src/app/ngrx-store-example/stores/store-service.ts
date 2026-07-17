@@ -20,8 +20,10 @@ export class UserServiceStore implements OnInit{
         return this.http.get(this.url);
     }
 
-    getById(id:number){
-        return this.http.get(`${this.url}/${id}`)
+    async getById(id:number){
+        const resp=  this.http.get(`${this.url}/${id}`); // 2 sec
+        console.log("Hi");
+        return resp;
     }
 
 

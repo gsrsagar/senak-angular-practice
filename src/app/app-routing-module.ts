@@ -1,14 +1,11 @@
 import { NgModule } from '@angular/core';
-import { RouterModule, Routes } from '@angular/router';
-import { Courses } from './courses/courses';
-import { App } from './app.component';
+import { RouterModule } from '@angular/router';
 import { Culture } from './culture/culture';
 import { HomeComponent } from './home/home.component';
-import { Layout } from './@core/layout/layout';
-import { Tempforms } from './tempforms/tempforms';
-import { Reactforms } from './reactforms/reactforms';
-import { Rxjsoperators } from './rxjsoperators/rxjsoperators';
 import { NgrxStoreExample } from './ngrx-store-example/ngrx-store-example';
+import { Reactforms } from './reactforms/reactforms';
+import { Tempforms } from './tempforms/tempforms';
+import { RxjsOperators } from './rxjs-operators/rxjs-operators';
 
 
 const routes = [
@@ -17,9 +14,8 @@ const routes = [
   { path: 'home', component: HomeComponent },
   { path: 'culture', component: Culture },
   { path: 'tempforms', component: Tempforms },
-   { path: 'reactforms', component: Reactforms },
-   { path:'rxjs-operators', component:Rxjsoperators},
-   { path:'ngrx-store',component:NgrxStoreExample},
+  { path: 'reactforms', component: Reactforms },
+  { path: 'rxjs', component: RxjsOperators },
   { path: '', component: HomeComponent }
 ]
 

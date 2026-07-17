@@ -7,6 +7,6 @@
         <p>Title : {{user.title}}</p>
     </div>
 </div>
-<div *ngIf="error$ | async">
-    {{error$.message}}
+<div *ngIf="error$ | async as error">
+    {{error?.message}}
 </div>

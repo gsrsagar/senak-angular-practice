@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Rxjsoperators } from './rxjsoperators';
+import { RxjsChild } from './rxjs-child';
 
-describe('Rxjsoperators', () => {
-  let component: Rxjsoperators;
-  let fixture: ComponentFixture<Rxjsoperators>;
+describe('RxjsChild', () => {
+  let component: RxjsChild;
+  let fixture: ComponentFixture<RxjsChild>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [Rxjsoperators],
+      declarations: [RxjsChild],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Rxjsoperators);
+    fixture = TestBed.createComponent(RxjsChild);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

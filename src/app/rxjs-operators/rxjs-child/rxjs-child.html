@@ -1,0 +1,11 @@
+<p>rxjs-child works!</p>
+<p>Name from the Parent1 : {{data1}}</p>
+<p>Name from the Parent2 : {{data2}}</p>
+<p>Name from the Parent3 : {{data3}}</p>
+<p>Name from the Parent4 : {{data4}}</p>
+
+<p>Name from the Parent5 : {{data5}}</p>
+<p>Data input :{{dataINput}}</p>
+<label>Eneter Name from Child</label><br/>
+<input type="text" placeholder="enter from child" [(ngModel)]="nameInputFromChild" />
+<button (click)="updateName()">Update From Child</button>

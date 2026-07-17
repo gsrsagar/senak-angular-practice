@@ -1,8 +1,29 @@
 <div>
     <p>Hi this is Sagar Reddy</p>
 </div>
-<div *ngFor="let user of users | async">
+<!-- <div *ngFor="let user of users | async">
     <p>{{user.name.firstname}}</p>
     <p>{{user.id}}</p>
     <p>{{user.phone}}</p>
+</div>
+<div *ngFor="let user of data">
+    <p>{{user.name.firstname}}</p>
+    <p>{{user.id}}</p>
+    <p>{{user.phone}}</p>
+</div> -->
+<div>
+    Next Value
+    <p>data :{{nextData}}</p>
+</div>
+<div>
+    Last Value :{{lastValue}}
+</div>
+<div>
+    First Value :{{firstValue}}
+</div>
+<div *ngIf="usersData$ | json as data">
+    {{data}}
+</div>
+<div *ngIf="moviesData$  | json as movies">
+    {{movies}}
 </div>

@@ -1,0 +1,12 @@
+<p>rxjs-operators works!</p>
+
+<p>This is Subject</p>
+<label>Enter Name</label>
+<input type="text" [(ngModel)]="name" placeholder="enter name" />
+<button (click)="updateName()">Update Name</button>
+
+<p>Emitted from child {{emitedFromChildValue}}</p>
+<div>
+    -------------Child-------------------------
+    <app-rxjs-child [input]="name" (emitedValue)="emitedFromChild($event)"></app-rxjs-child>
+</div>
